@@ -1,0 +1,107 @@
+
+hr{
+    text-decoration: wavy;
+}
+.banner{
+    height: 150px;
+    width: 100%;
+    background-image: linear-gradient(#031052, #0841b1);
+    background-size: cover;
+    display: flex;
+    place-content: space-evenly;
+    gap: 30px;
+
+}
+.empty{
+    width: 200px;
+
+}
+.text{
+    color: white;
+    font-size: 50px;
+    place-self: center;
+
+    
+}
+.image{
+    height: 100px;
+    width: 200px;
+    
+    background-image: url("assests/ixigo_birthday.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    place-self: center;
+}
+.header{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    background-color: whitesmoke;
+    place-items: center;
+    justify-content: space-evenly;
+    
+}
+.logo{
+   
+    font-size: 20px;
+    color: white;
+}
+.hleft{
+    display: flex;
+    height: 25px;
+    width: 80px;
+    background-color: rgb(227, 86, 26);
+    place-content: center;
+    border-radius: 10px;
+    
+}
+.hmid{
+    display: flex;
+    gap: 50px;
+}
+.hright{
+    display: flex;
+
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.small-line{
+    width: 100%;
+    height: 12px;
+    background-image: url('https://images.ixigo.com/image/upload/bb1da9a569b99f86ec71580cca5d044e-zuwuo.png');
+    background-size: contain;
+
+} 
+
+.mode{
+    height: 60px;
+    width: 80%;
+    border: 2px solid wheat;
+    border-radius: 10px;
+    display: flex;
+    margin-left: 100px;
+    gap: 60px;
+    place-items: center;
+    
+}
+.bus,.train,.plane,.hotel{
+  height: 40px;
+  width: 50px;
+  border: 2px solid wheat;
+  border-radius: 10px;
+}
+.text{
+    color: rgb(24, 25, 26);
+    font-size: 15px;
+}
+.mode1{
+    display: flex;
+    margin-left: 10px;
+}
+.last{
+  margin-left:200px ;
+  place-self: center;
+}
