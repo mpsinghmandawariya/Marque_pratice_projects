@@ -15,11 +15,14 @@ html, body {
 .game{
     width: 800px;
     height: 400px;
-    background-color: skyblue;
+    /* background-color: skyblue; */
+    background-image: url(image.png);
     margin: 50px auto;
     position: relative;
     overflow: hidden;
     border-bottom: 50px solid green;
+    background-size: cover;
+    
 
 }
 .mario {
@@ -35,8 +38,8 @@ html, body {
     object-fit: cover;
 }
 .obstacle{
-    width: 40px;
-    height: 70px;
+    width: 25px;
+    height: 50px;
     background-color: brown;
     position: absolute;
     right: 0;
